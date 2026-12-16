@@ -1,6 +1,6 @@
 # Arduino Projects
 
-Practice sketches from learning embedded programming on the Arduino Uno, 2020 – 2022: one sketch per sensor, display, input or radio module, plus the small cars that combined them. Most are short exercises; the robot-car sketches led to my final-year project, the [Adaptive Driving Assistance System](https://github.com/vanditpatel/Adaptive-Driving-Assistance-System).
+Sketches from my Embedded IoT internship at Robotrix India (Aug 2018 – Aug 2019): one sketch per sensor, display, input or radio module, plus the small cars that combined them. Most are short exercises. The two `adas_*` sketches in `motors/` are later test code from my final-year project, the [Adaptive Driving Assistance System](https://github.com/vanditpatel/Adaptive-Driving-Assistance-System) (2022).
 
 A few sketches started from library or vendor examples; they're marked *(example)* below.
 
